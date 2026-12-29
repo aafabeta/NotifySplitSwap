@@ -14,6 +14,9 @@ Android 16, CP1A.260505.005
 KernelSU v3.3.1, LKM  
 LSPosed API 102  
 
+### 關於開發(Using Vibe Coding)  
+有使用Gemini生成的程式碼，因此在包名加上`vb`，表示使用Vibe Coding完成。
+
 ### 垃圾話
 <details>
 <summary><b>（點此展開）</b></summary>
