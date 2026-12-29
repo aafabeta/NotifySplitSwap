@@ -27,11 +27,11 @@ LSPosed API 102
 「通知在左、快速設定在右」這個設計，早在Android 3.0和4.0就已經刻在每一個平板用戶的潛意識裡了。這個設計有多好用？到了iOS 11，iPhone變成全螢幕設計的時候，也被蘋果拿到iOS上面去用了。<br>
 <br>
 <img width="1200" height="750" alt="68a004792ea834ed40c5958a35571a0e-1200-80 jpg" src="https://github.com/user-attachments/assets/4d2606ae-6ef5-476c-87e6-749ed92af43e" /><br>
-android 3.0的快速設定<br>
+<p align="center">android 3.0的快速設定，<a href="https://www.techradar.com/reviews/pc-mac/tablets/android-3-0-honeycomb-937798/review/5">圖片來源</a></p><br>
 <img width="701" height="438" alt="images (1)" src="https://github.com/user-attachments/assets/2a1f26bf-5cc5-4783-ad73-e150e7879d4b" /><br>
-android 4.0的通知欄<br>
+<p align="center">android 4.2的通知欄，<a href="https://arstechnica.com/gadgets/2012/11/review-android-4-2-is-a-sweeter-tasting-jelly-bean/">圖片來源</a></p><br>
 <img width="1142" height="644" alt="iPhone_X_gestures_571x321 jpg large" src="https://github.com/user-attachments/assets/a743f5ba-f7ae-4e2d-a8c3-8a4440b78550" /><br>
-iOS 11的控制中心<br>
+<p align="center">iOS 11的控制中心，<a href="https://www.apple.com/kw/newsroom/2017/09/the-future-is-here-iphone-x/">圖片來源</a></p><br>
 <br>
 結果在Android 12L的時候，不知道哪一個喝醉的工程師說「嘿！我們來給他左右對調吧！」重點是，他的上級主管居然還同意了？<br>
 <br>
