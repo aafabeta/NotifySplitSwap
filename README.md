@@ -10,10 +10,13 @@
   點一下小桿桿，也會有視覺回饋，暗示你多按幾下會有事情發生。我討厭不看說明書的人，但我做的東西必須不看說明書也會用。如果做到這樣了你還不會用，那就不是你我的問題了，而是Google的問題，因為這個邏輯是學Google原生系統的。  
 
 ### 測試環境
-Google Pixel Fold ***(適用於折疊裝置。)***  
+Google Pixel Fold   
 Android 16, CP1A.260505.005  
 KernelSU v3.3.1, LKM  
-LSPosed API 102  
+LSPosed API 102<br>
+<br>
+***適用於折疊裝置。***<br>
+<br>
 
 ### 關於開發(Vibe Coding)  
 有使用Gemini生成的程式碼，因此在包名加上`vb`，表示使用Vibe Coding完成。
