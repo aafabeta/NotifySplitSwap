@@ -1,5 +1,9 @@
-# NotifySplitSwap
-### 使用說明
+# NotifySplitSwap  
+### 效果預覽  
+<img width="2208" height="1840" alt="Screenshot_20261228-120209" src="https://github.com/user-attachments/assets/fc45e334-bcb8-4992-95d0-35fd0988dbf7" />  
+<p align="center">左右互換的通知面板</p>
+
+### 使用說明  
 安裝模組之後，作用域勾選`SystemUI`，重啟SystemUI，模組即生效。通知欄中央會有一個小桿桿，快速點兩下即可對調方向，邏輯就跟你平常在用分割畫面一樣（雖然其實根本沒有人在用分割畫面這破功能）。  
 
 ### 特性
